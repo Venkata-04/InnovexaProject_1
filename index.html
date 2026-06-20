@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undi Venkata Naga Siva — Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <header class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#home" class="logo"><span class="logo-bracket">&lt;</span>AM<span class="logo-bracket">/&gt;</span></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+        </div>
+    </header>
+
+    <!-- HOME / HERO -->
+    <section class="hero" id="home">
+        <div class="hero-grid"></div>
+        <div class="hero-content">
+            <p class="eyebrow">// full stack developer</p>
+            <h1 class="hero-title">
+                <span class="terminal-line">
+        <span class="prompt">$</span>
+                <span id="typedText" class="typed"></span><span class="cursor">&nbsp;</span>
+                </span>
+            </h1>
+            <p class="hero-sub">I design and build fast, responsive websites &mdash; from clean markup to interfaces people actually enjoy using.</p>
+            <div class="hero-actions">
+                <a href="#portfolio" class="btn btn-primary">View my work</a>
+                <a href="#contact" class="btn btn-ghost">Get in touch</a>
+            </div>
+            <div class="hero-stack">
+                <span class="stack-pill">HTML5</span>
+                <span class="stack-pill">CSS3</span>
+                <span class="stack-pill">JavaScript</span>
+            </div>
+        </div>
+        <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+            <span></span>
+        </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="section-head reveal">
+            <p class="section-tag">01 &mdash; about</p>
+            <h2 class="section-title">Built for clarity,<br>built to last.</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <p>I'm a full stack developer focused on the front end: turning a design brief into a website that is fast, accessible and genuinely easy to maintain. Every project starts with the same question &mdash; what does the person on the other side
+                    of the screen actually need?</p>
+                <p>That means semantic markup, CSS that doesn't fight itself, and JavaScript that's there to help, not to show off.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-num" data-count="3">0</span>
+                        <span class="stat-label">Core technologies</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-count="100">0</span>
+                        <span class="stat-label">% responsive</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-count="6">0</span>
+                        <span class="stat-label">Step workflow</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-panel reveal">
+                <div class="code-card">
+                    <div class="code-card-head">
+                        <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                        <span class="code-card-title">profile.js</span>
+                    </div>
+                    <pre class="code-card-body"><code><span class="ck">const</span> <span class="cv">developer</span> = {
+  <span class="cp">name</span>: <span class="cs">"Undi Venkata Naga Siva"</span>,
+  <span class="cp">role</span>: <span class="cs">"Full Stack Dev"</span>,
+  <span class="cp">stack</span>: [<span class="cs">"HTML"</span>, <span class="cs">"CSS"</span>, <span class="cs">"JS"</span>],
+  <span class="cp">focus</span>: <span class="cs">"clean, fast UI"</span>,
+  <span class="cp">available</span>: <span class="ck">true</span>
+};</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section section-alt" id="services">
+        <div class="section-head reveal">
+            <p class="section-tag">02 &mdash; services</p>
+            <h2 class="section-title">What I can build for you</h2>
+        </div>
+        <div class="cards-grid">
+            <div class="card reveal">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M8 21h8M12 17v4"/></svg></div>
+                <h3>Responsive Websites</h3>
+                <p>Layouts that adapt cleanly from a 5" phone to a 27" monitor, with no broken breakpoints.</p>
+            </div>
+            <div class="card reveal">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+                <h3>Clean, Modular Code</h3>
+                <p>Organized HTML, CSS and JS that's easy to read, extend and hand off to another developer.</p>
+            </div>
+            <div class="card reveal">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M13 2 3 14h7l-1 8 11-12h-7l1-8z"/></svg></div>
+                <h3>Interactive UI</h3>
+                <p>Smooth navigation, hover states and micro-interactions that make a site feel alive.</p>
+            </div>
+            <div class="card reveal">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+                <h3>Performance Tuning</h3>
+                <p>Optimized assets and lean code so pages load fast and stay smooth on any connection.</p>
+            </div>
+            <div class="card reveal">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-4z"/></svg></div>
+                <h3>Cross-Browser Testing</h3>
+                <p>Verified across major browsers and devices so every visitor gets a consistent experience.</p>
+            </div>
+            <div class="card reveal">
+                <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div>
+                <h3>Easy Maintenance</h3>
+                <p>Well-structured code that makes future updates simple instead of stressful.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section" id="portfolio">
+        <div class="section-head reveal">
+            <p class="section-tag">03 &mdash; portfolio</p>
+            <h2 class="section-title">Selected work</h2>
+        </div>
+        <div class="filter-bar reveal" id="filterBar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="business">Business</button>
+            <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+            <button class="filter-btn" data-filter="personal">Personal</button>
+        </div>
+        <div class="portfolio-grid" id="portfolioGrid">
+            <div class="project-card" data-cat="business">
+                <div class="project-thumb thumb-1"></div>
+                <div class="project-info">
+                    <h3>Northwind Consulting</h3>
+                    <p>Corporate site with service pages and a lead-capture contact form.</p>
+                    <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+                </div>
+            </div>
+            <div class="project-card" data-cat="ecommerce">
+                <div class="project-thumb thumb-2"></div>
+                <div class="project-info">
+                    <h3>Lumen Goods Shop</h3>
+                    <p>Product catalog with filtering, a cart preview and responsive grid.</p>
+                    <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+                </div>
+            </div>
+            <div class="project-card" data-cat="personal">
+                <div class="project-thumb thumb-3"></div>
+                <div class="project-info">
+                    <h3>Trail Journal</h3>
+                    <p>A personal hiking-log site with interactive maps and entry cards.</p>
+                    <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+                </div>
+            </div>
+            <div class="project-card" data-cat="business">
+                <div class="project-thumb thumb-4"></div>
+                <div class="project-info">
+                    <h3>Atlas Studio</h3>
+                    <p>Architecture firm portfolio with a smooth-scroll project gallery.</p>
+                    <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+                </div>
+            </div>
+            <div class="project-card" data-cat="ecommerce">
+                <div class="project-thumb thumb-5"></div>
+                <div class="project-info">
+                    <h3>BrewCart</h3>
+                    <p>Coffee subscription storefront with quantity steppers and live totals.</p>
+                    <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+                </div>
+            </div>
+            <div class="project-card" data-cat="personal">
+                <div class="project-thumb thumb-6"></div>
+                <div class="project-info">
+                    <h3>Daily Sketch</h3>
+                    <p>A minimal art-sharing journal with a lightbox image viewer.</p>
+                    <div class="tag-row"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+        <div class="section-head reveal">
+            <p class="section-tag">04 &mdash; contact</p>
+            <h2 class="section-title">Let's build something</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info reveal">
+                <p>Have a project in mind? Send a few details and I'll get back to you within a day or two.</p>
+                <div class="info-row">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6 12 13 2 6"/><path d="M2 6h20v12H2z"/></svg>
+                    <span>venkatnaiduaa@gmail.com</span>
+                </div>
+                <div class="info-row">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.4 2.1L8.1 9.6a16 16 0 0 0 6.3 6.3l1.1-1.2a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2z"/></svg>
+                    <span>+91 9666894755</span>
+                </div>
+                <div class="info-row">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>Rajahmundry, India</span>
+                </div>
+            </div>
+            <form class="contact-form reveal" id="contactForm" novalidate>
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name">
+                    <span class="error-msg" id="nameError"></span>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com">
+                    <span class="error-msg" id="emailError"></span>
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tell me about your project"></textarea>
+                    <span class="error-msg" id="messageError"></span>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Send message</button>
+                <p class="form-success" id="formSuccess">Message sent &mdash; thanks for reaching out. I'll reply soon.</p>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Undi Venkata Naga Siva. Built with HTML, CSS &amp; JavaScript.</p>
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
